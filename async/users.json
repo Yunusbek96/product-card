@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "name": "Влад",
+    "surname": "Иванов",
+    "email": "vlad@example.com",
+    "age": 20,
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "name": "Евгений",
+    "surname": "Смирнов",
+    "email": "evgen@example.com",
+    "age": 25,
+    "role": "user"
+  },
+  {
+    "id": 3,
+    "name": "Анна",
+    "surname": "Петрова",
+    "email": "anna@example.com",
+    "age": 22,
+    "role": "manager"
+  },
+    {
+    "id": 4,
+    "name": "Мария",
+    "surname": "Сидорова",
+    "email": "maria@example.com",
+    "age": 28,
+    "role": "editor"
+  },
+  {
+    "id": 5,
+    "name": "Алексей",
+    "surname": "Кузнецов",
+    "email": "alex@example.com",
+    "age": 31,
+    "role": "user"
+  },
+  {
+    "id": 6,
+    "name": "Елена",
+    "surname": "Попова",
+    "email": "elena@example.com",
+    "age": 24,
+    "role": "manager"
+  },
+  {
+    "id": 7,
+    "name": "Дмитрий",
+    "surname": "Волков",
+    "email": "dmitry@example.com",
+    "age": 35,
+    "role": "admin"
+  },
+  {
+    "id": 8,
+    "name": "Ольга",
+    "surname": "Соколова",
+    "email": "olga@example.com",
+    "age": 19,
+    "role": "user"
+  },
+  {
+    "id": 9,
+    "name": "Иван",
+    "surname": "Лебедев",
+    "email": "ivan@example.com",
+    "age": 42,
+    "role": "editor"
+  },
+  {
+    "id": 10,
+    "name": "Татьяна",
+    "surname": "Козлова",
+    "email": "tatiana@example.com",
+    "age": 27,
+    "role": "user"
+  },
+  {
+    "id": 11,
+    "name": "Сергей",
+    "surname": "Новиков",
+    "email": "sergey@example.com",
+    "age": 33,
+    "role": "manager"
+  },
+  {
+    "id": 12,
+    "name": "Анастасия",
+    "surname": "Морозова",
+    "email": "anastasia@example.com",
+    "age": 22,
+    "role": "user"
+  },
+  {
+    "id": 13,
+    "name": "Павел",
+    "surname": "Орлов",
+    "email": "pavel@example.com",
+    "age": 29,
+    "role": "admin"
+  }
+]
