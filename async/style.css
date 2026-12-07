@@ -125,3 +125,11 @@ body {
   background: var(--primary);
   box-shadow: 0 0 15px rgba(90, 59, 140, 0.5);
 }
+
+.status {
+  color: var(--text-main);
+}
+
+.status.error {
+  color: #ff4d4d;
+}
